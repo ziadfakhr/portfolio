@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ziad Fakhr | Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Ziad Fakhr – front-end developer and Computer & Information Technology student from Zagazig, Egypt."
+    />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Header / Navbar -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="#home" class="logo">Ziad<span>Fakhr</span></a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="nav">
+          <ul>
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero / Home -->
+      <section id="home" class="section hero">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p class="eyebrow">Front-End Developer</p>
+            <h1>
+              Hi, I'm
+              <span class="accent">Ziad Baligh</span>
+            </h1>
+            <p class="subtitle">
+              Student in Computer & Information Technology, passionate about building clean, modern and responsive web
+              experiences.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn primary">View Projects</a>
+              <a href="#contact" class="btn ghost">Contact Me</a>
+            </div>
+
+            <div class="hero-meta">
+              <span><i class="fa-solid fa-location-dot"></i> Zagazig, Sharkia, Egypt</span>
+              <span><i class="fa-brands fa-github"></i> github.com/ziadfakhr</span>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <div class="image-frame">
+              <img src="img/ziad-baligh.jpeg" alt="Portrait of Ziad Fakhr" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">What I work with</p>
+            <h2>Skills</h2>
+            <p class="subtitle">
+              A quick overview of the technologies and tools I use to build fast, accessible and responsive websites.
+            </p>
+          </div>
+
+          <div class="grid skills-grid">
+            <article class="card">
+              <i class="fa-brands fa-html5 card-icon"></i>
+              <h3>HTML</h3>
+              <p>I can structure semantic, accessible pages with clean, organized markup.</p>
+            </article>
+
+            <article class="card">
+              <i class="fa-brands fa-css3-alt card-icon"></i>
+              <h3>CSS</h3>
+              <p>I create modern layouts using Flexbox & Grid, with attention to responsive design.</p>
+            </article>
+
+            <article class="card">
+              <i class="fa-brands fa-js card-icon"></i>
+              <h3>JavaScript</h3>
+              <p>I add interactivity, animations and dynamic behavior to improve user experience.</p>
+            </article>
+
+            <article class="card">
+              <i class="fa-brands fa-github card-icon"></i>
+              <h3>Git & GitHub</h3>
+              <p>I manage my code with Git and host projects on GitHub for collaboration.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Recent work</p>
+            <h2>Projects</h2>
+            <p class="subtitle">
+              A selection of practice and personal projects that showcase my front-end skills. I keep improving and
+              adding more.
+            </p>
+          </div>
+
+          <div class="grid projects-grid">
+            <article class="project-card">
+              <div class="project-tag">Landing Page</div>
+              <h3>Modern Agency Website</h3>
+              <p>
+                A responsive landing page for a digital agency with smooth scrolling navigation and reusable components.
+              </p>
+              <div class="project-meta">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a href="#" class="project-link">
+                View project
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </article>
+
+            <article class="project-card">
+              <div class="project-tag">To-Do list</div>
+              <h3>Todo List App</h3>
+              <p>
+                A full-featured todo list application with a comprehensive dashboard. Users can add, edit, delete, and mark tasks as complete. The dashboard displays statistics including total tasks, completed tasks, and progress tracking.
+              </p>
+              <div class="project-meta">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>LocalStorage</span>
+              </div>
+              <a href="https://ziad-baligh-todolist.netlify.app/" target="_blank" class="project-link">
+                View project
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </article>
+
+              <article class="project-card">
+              <div class="project-tag">Wheather App</div>
+              <h3>Wheather app</h3>
+              <p>
+              Get real-time weather updates with temperature, humidity, wind speed, and conditions for any city.
+                Dynamic backgrounds make the experience visually engaging and easy to use.
+              </p>
+              <div class="project-meta">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a href="https://ziad-baligh-weather-app.netlify.app/" target="_blank" class="project-link">
+                View project
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <div class="container contact-grid">
+          <div class="section-header contact-header">
+            <p class="eyebrow">Let's work together</p>
+            <h2>Contact</h2>
+            <p class="subtitle">
+              Have a project idea, internship opportunity or just want to say hi? Send me a message and I'll get back
+              to you.
+            </p>
+
+            <div class="contact-meta">
+              <p><i class="fa-regular fa-envelope"></i> fkhrzyad@gmail.com</p>
+              <p><i class="fa-brands fa-github"></i> github.com/ziadfakhr</p>
+            </div>
+          </div>
+
+          <form class="contact-form">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" />
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..."></textarea>
+            </div>
+
+            <button type="submit" class="btn primary full-width">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Ziad Fakhr. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="https://github.com/ziadfakhr" target="_blank" aria-label="GitHub profile" ><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/ziad-fakhr-4a2623330" target="_blank" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:fkhrzyad@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
